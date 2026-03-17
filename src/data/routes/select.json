@@ -1,0 +1,52 @@
+{
+    "__mock": {
+        "mode": "success"
+    },
+    "view": {
+        "myLabel": "나의 MBTI는?",
+        "yourLabel": "상대방 MBTI는?",
+        "ctaLabel": "케미 확인하기",
+        "ctaDisabledLabel": "두 개를 모두 선택해주세요",
+        "types": [
+            "INTJ",
+            "INTP",
+            "ENTJ",
+            "ENTP",
+            "INFJ",
+            "INFP",
+            "ENFJ",
+            "ENFP",
+            "ISTJ",
+            "ISTP",
+            "ESTJ",
+            "ESTP",
+            "ISFJ",
+            "ISFP",
+            "ESFJ",
+            "ESFP"
+        ],
+        "typeColors": {
+            "INTJ": "#7B2FBE",
+            "INTP": "#6A0DAD",
+            "ENTJ": "#9D4EDD",
+            "ENTP": "#B44FE8",
+            "INFJ": "#C77DFF",
+            "INFP": "#DA9FFF",
+            "ENFJ": "#E040FB",
+            "ENFP": "#F472B6",
+            "ISTJ": "#4361EE",
+            "ISTP": "#3A86FF",
+            "ESTJ": "#4895EF",
+            "ESTP": "#56CFE1",
+            "ISFJ": "#2EC4B6",
+            "ISFP": "#06D6A0",
+            "ESFJ": "#80B918",
+            "ESFP": "#AACC00"
+        }
+    },
+    "actions": {
+        "selectMy": "SELECT_MY",
+        "selectYour": "SELECT_YOUR",
+        "confirm": "GO_LOADING"
+    }
+}

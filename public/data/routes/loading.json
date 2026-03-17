@@ -1,0 +1,18 @@
+{
+    "__mock": {
+        "mode": "success"
+    },
+    "view": {
+        "durationMs": 2500,
+        "messages": [
+            "성격 파동 분석 중...",
+            "케미 지수 계산 중...",
+            "궁합 데이터 매칭 중...",
+            "등급 확정 중..."
+        ],
+        "particleCount": 60
+    },
+    "actions": {
+        "complete": "GO_RESULT"
+    }
+}

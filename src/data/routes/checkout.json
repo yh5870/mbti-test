@@ -1,0 +1,20 @@
+{
+    "__mock": {
+        "mode": "success"
+    },
+    "view": {
+        "product": "MBTI 프리미엄 공략집",
+        "description": "상대방과 더 잘 지내는 법, 갈등 해결 방법, 관계 심화 가이드",
+        "price": "900",
+        "benefits": [
+            "💬 상대방과 대화하는 법 (상황별 스크립트 포함)",
+            "💥 갈등 발생 시 즉각 대처법 3가지",
+            "🔮 장기적 관계 발전 로드맵",
+            "🎯 상대방이 가장 싫어하는 행동 TOP 5"
+        ]
+    },
+    "actions": {
+        "success": "PAY_SUCCESS",
+        "fail": "PAY_FAIL"
+    }
+}

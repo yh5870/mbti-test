@@ -1,0 +1,18 @@
+{
+  "__mock": { "mode": "success" },
+  "view": {
+    "headline": "우리 사이, 몇 점일까?",
+    "subheadline": "MBTI로 알아보는 케미 등급",
+    "ctaLabel": "궁합 확인하기",
+    "placeholder": "예: 오늘 소개팅 상대가 INTJ인데 나는 ENFP야, 잘 맞을까?",
+    "rankingTitle": "오늘의 인기 케미 TOP 3",
+    "ranking": [
+      { "my": "ENFP", "your": "INTJ", "grade": "S", "alias": "자석 같은 사이" },
+      { "my": "INFP", "your": "ENFJ", "grade": "A", "alias": "소울메이트" },
+      { "my": "ESTP", "your": "ISFJ", "grade": "B", "alias": "균형의 이중주" }
+    ]
+  },
+  "actions": {
+    "start": "GO_SELECT"
+  }
+}
